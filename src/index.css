@@ -1,0 +1,262 @@
+@import "tailwindcss";
+
+@theme {
+  /* Signboard-inspired core palette extracted from real Anbu Sarbath name board */
+  --color-board: #161D20;
+  --color-board-deep: #101618;
+  --color-board-surface: #1F282C;
+  --color-board-elevated: #273237;
+
+  /* Signature bright lettering green from "அன்பு சர்பத்" */
+  --color-mint: #7EE86A;
+  --color-mint-hover: #6BD856;
+
+  /* Signboard curved splash arc accents & storefront yellow lattice */
+  --color-arc-berry: #E92B7F;
+  --color-arc-aqua: #1ECAD3;
+  --color-arc-orange: #F58B23;
+  --color-arc-yellow: #F5C71A;
+
+  /* Warm ivory storefront contrast */
+  --color-ivory: #FBF8F1;
+  --color-ivory-muted: #F2EDE2;
+
+  --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-tamil: "Noto Sans Tamil", "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #161D20;
+    color: #FBF8F1;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.font-tamil {
+  font-family: var(--font-tamil);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Signboard arc spectrum divider */
+.bg-board-spectrum {
+  background: linear-gradient(
+    90deg,
+    #E92B7F 0%,
+    #1ECAD3 26%,
+    #F58B23 52%,
+    #F5C71A 76%,
+    #7EE86A 100%
+  );
+}
+
+/* Subtle diamond lattice pattern inspired by the yellow Anbu Sarbath storefront wall */
+.bg-lattice-subtle {
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(245, 199, 26, 0.065) 0px,
+      rgba(245, 199, 26, 0.065) 1px,
+      transparent 1px,
+      transparent 18px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(245, 199, 26, 0.065) 0px,
+      rgba(245, 199, 26, 0.065) 1px,
+      transparent 1px,
+      transparent 18px
+    );
+}
+
+/* Gentle floating motion for citrus slices & hero accents */
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(4deg);
+  }
+}
+
+@keyframes float-gentle-alt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-3deg);
+  }
+  50% {
+    transform: translate3d(0, 10px, 0) rotate(3deg);
+  }
+}
+
+.animate-float-slow {
+  animation: float-gentle 7s ease-in-out infinite;
+}
+
+.animate-float-alt {
+  animation: float-gentle-alt 8.5s ease-in-out infinite;
+}
+
+/* Subtle rising effervescent sarbath bubbles (compositor-only) */
+@keyframes fizz-rise {
+  0% {
+    transform: translate3d(0, 18px, 0) scale(0.75);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  80% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(0, -140px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.animate-fizz {
+  animation: fizz-rise var(--fizz-duration, 7s) ease-in infinite;
+  animation-delay: var(--fizz-delay, 0s);
+}
+
+/* Signboard arc draw-in entrance */
+@keyframes arc-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.88) translate3d(0, 4px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-arc-in {
+  animation: arc-pop 600ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Infinite smooth brand marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 28s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrap:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+/* Subtle card filter / view swap transition */
+@keyframes fade-up-soft {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up-soft 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Lightbox image reveal */
+@keyframes lightbox-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-lightbox-in {
+  animation: lightbox-in 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Scroll reveal helper (compositor properties only) */
+.reveal-base {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition: opacity 650ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Subtle shine sweep on primary CTA buttons */
+.btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%) skewX(-18deg);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.35) 50%,
+    transparent 100%
+  );
+  transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.btn-sheen:hover::after {
+  transform: translateX(120%) skewX(-18deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow,
+  .animate-float-alt,
+  .animate-fizz,
+  .animate-arc-in,
+  .animate-marquee,
+  .animate-fade-up,
+  .animate-lightbox-in {
+    animation: none;
+  }
+  .btn-sheen::after {
+    display: none;
+  }
+  .reveal-base {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

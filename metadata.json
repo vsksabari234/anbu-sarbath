@@ -1,0 +1,6 @@
+{
+  "name": "Anbu Sarbath",
+  "description": "Refreshing lime sarbath, orange drinks, and welcoming hospitality at Anbu Sarbath (அன்பு சர்பத்), Durugam Road, Kottaimedu, Kallakurichi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
