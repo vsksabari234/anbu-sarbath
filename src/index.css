@@ -238,6 +238,49 @@
   transform: translateX(120%) skewX(-18deg);
 }
 
+/* Hero interactive showcase progress sweep & gentle slide zoom */
+@keyframes hero-progress {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.animate-hero-progress {
+  transform-origin: left center;
+  animation: hero-progress var(--hero-duration, 4800ms) linear forwards;
+}
+
+@keyframes hero-img-in {
+  0% {
+    opacity: 0;
+    transform: scale(1.045);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-hero-img-in {
+  animation: hero-img-in 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes scroll-bob {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, 5px, 0);
+  }
+}
+
+.animate-scroll-bob {
+  animation: scroll-bob 2.4s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -248,7 +291,10 @@
   .animate-arc-in,
   .animate-marquee,
   .animate-fade-up,
-  .animate-lightbox-in {
+  .animate-lightbox-in,
+  .animate-hero-progress,
+  .animate-hero-img-in,
+  .animate-scroll-bob {
     animation: none;
   }
   .btn-sheen::after {

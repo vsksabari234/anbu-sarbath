@@ -89,7 +89,7 @@ export const DRINKS_MENU: DrinkItem[] = [
     description:
       'Refreshing lime sarbath served cold with visible basil seeds and a bright slice of lime on the rim for a crisp finish.',
     priceLabel: 'Ask for Price',
-    image: '/src/assets/images/sabja_lime_sr_1798354721433.jpg',
+    image: '/src/assets/images/sabja_lime_hq_1798355366536.jpg',
     imageAlt: 'Hand holding a chilled glass of lime sarbath with basil seeds and a striped straw',
   },
   {
@@ -101,7 +101,7 @@ export const DRINKS_MENU: DrinkItem[] = [
     description:
       'A frosty tall glass finished with a slice of lime and hints of mint, prepared fresh at the counter when you drop by.',
     priceLabel: 'Ask for Price',
-    image: '/src/assets/images/lime_classic_sr_1798354723189.jpg',
+    image: '/src/assets/images/lime_classic_hq_1798355364022.jpg',
     imageAlt: 'Frosty tall glass of classic lime sarbath with lime slice and mint',
   },
   {
@@ -113,7 +113,7 @@ export const DRINKS_MENU: DrinkItem[] = [
     description:
       'Vibrant amber-orange chilled drinks garnished with fresh citrus and mint—ideal to share across the table with friends or family.',
     priceLabel: 'Ask for Price',
-    image: '/src/assets/images/orange_refreshment_sr_1798354721372.jpg',
+    image: '/src/assets/images/orange_refreshment_hq_1798355366717.jpg',
     imageAlt: 'Two glasses of orange refreshment with crossed straws, orange slices, and mint at Anbu Sarbath',
     featured: true,
   },
@@ -144,7 +144,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'gal-exterior',
-    src: '/src/assets/images/shop_exterior_sr_1798354725332.jpg',
+    src: '/src/assets/images/shop_exterior_hq_1798355364360.jpg',
     alt: 'Exterior storefront of Anbu Sarbath showing the Tamil signboard அன்பு சர்பத் and guests outside',
     title: 'Our Storefront',
     caption: 'Welcoming visitors outside our Kottaimedu storefront under the sign “அன்பு சர்பத் — A sip of love.”',
@@ -154,7 +154,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'gal-orange-duo',
-    src: '/src/assets/images/orange_refreshment_sr_1798354721372.jpg',
+    src: '/src/assets/images/orange_refreshment_hq_1798355366717.jpg',
     alt: 'Pair of orange refreshment glasses garnished with mint leaves and orange slices',
     title: 'Orange Refreshment',
     caption: 'Chilled citrus refreshment served for two.',
@@ -174,7 +174,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'gal-sabja',
-    src: '/src/assets/images/sabja_lime_sr_1798354721433.jpg',
+    src: '/src/assets/images/sabja_lime_hq_1798355366536.jpg',
     alt: 'Fresh glass of lime sarbath with basil seeds and lime slice held up near the shop',
     title: 'Sabja Lime Pour',
     caption: 'Crisp, chilled lime sarbath ready to sip on the go.',
@@ -184,7 +184,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'gal-happy-child',
-    src: '/images/happy-moments.jpg',
+    src: '/src/assets/images/happy_moments_hq_1798355362011.jpg',
     alt: 'Smiling child looking happy while enjoying a glass of chilled drink at Anbu Sarbath',
     title: 'A Sip of Happiness',
     caption: 'Little smiles shared over a cool glass at the shop.',
@@ -194,7 +194,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'gal-lime-classic',
-    src: '/src/assets/images/lime_classic_sr_1798354723189.jpg',
+    src: '/src/assets/images/lime_classic_hq_1798355364022.jpg',
     alt: 'Close-up of a frosty glass of lime sarbath with condensation and a lime slice',
     title: 'Frosty Lime Glass',
     caption: 'Chilled to the rim with a slice of lime.',
@@ -204,7 +204,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'gal-visitors',
-    src: '/images/shop-visitors.jpg',
+    src: '/src/assets/images/shop_visitors_hq_1798355361808.jpg',
     alt: 'Family smiling together inside Anbu Sarbath in Kallakurichi',
     title: 'Community Moments',
     caption: 'Friends and families gathering at Anbu Sarbath.',
@@ -217,12 +217,12 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 export const HERO_MEDIA = {
   mainImage: '/src/assets/images/lime_sarbath_sr_1798354720716.jpg',
   mainAlt: 'Chilled Anbu Sarbath lime sarbath glass with fresh lime garnish against evening lights in Kallakurichi',
-  macroDetail: '/src/assets/images/lime_classic_sr_1798354723189.jpg',
+  macroDetail: '/src/assets/images/lime_classic_hq_1798355364022.jpg',
   macroAlt: 'Close-up of chilled lime sarbath condensation and lime slice at Anbu Sarbath',
 };
 
 export const ABOUT_MEDIA = {
-  exterior: '/src/assets/images/shop_exterior_sr_1798354725332.jpg',
+  exterior: '/src/assets/images/shop_exterior_hq_1798355364360.jpg',
   exteriorAlt: 'Anbu Sarbath storefront exterior with yellow patterned facade and Tamil sign அன்பு சர்பத்',
   interior: '/src/assets/images/shop_interior_sr_1798354728168.jpg',
   interiorAlt: 'Anbu Sarbath interior drink counter and preparation area in Kallakurichi',
