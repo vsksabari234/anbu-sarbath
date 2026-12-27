@@ -111,8 +111,8 @@ export function Hero() {
           </div>
 
           {/* Right Hero Photography Column */}
-          <div className="lg:col-span-5 relative flex items-stretch">
-            <div className="relative z-10 w-full aspect-[4/4.6] lg:aspect-auto lg:min-h-[500px] rounded-2xl overflow-hidden bg-[#1F282C] shadow-2xl shadow-black/45 ring-1 ring-[#FBF8F1]/10">
+          <div className="lg:col-span-5 relative flex items-stretch justify-center">
+            <div className="relative z-10 w-full max-w-md mx-auto lg:max-w-none aspect-[4/4.6] lg:aspect-auto lg:min-h-[500px] rounded-2xl overflow-hidden bg-[#1F282C] shadow-2xl shadow-black/45 ring-1 ring-[#FBF8F1]/10">
               <SpectrumRule className="absolute top-0 inset-x-0 z-20 rounded-none h-[4px]" />
               <SafeImage
                 src={HERO_MEDIA.mainImage}
